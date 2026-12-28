@@ -5,7 +5,7 @@ A retrieval-based medical Q&A assistant built over the **NIH MedQuAD** dataset (
 ## Demo
 
 ### Grounded Medical Answer with Inline Citations
-![Medical Answer Demo](screenshots/demo_answer.png)
+![Medical Answer Demo](screenshots/demo_answers.png)
 
 ### Low-Confidence Refusal Guardrail (Off-Topic Query)
 ![Off-Topic Refusal Demo](screenshots/demo_refusal.png)
